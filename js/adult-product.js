@@ -3,10 +3,13 @@
   var gallery = document.querySelector('[data-gallery]');
   if (!gallery) return;
   var images = [
-    { src: 'assets/img/adult-ventilator.jpg', alt: 'Shreeyash 900 DV adult ventilator front view' },
-    { src: 'assets/img/adult-ventilator-1.jpg', alt: 'Shreeyash 900 DV adult ventilator alternate view' },
-    { src: 'assets/img/adult-ventilator-2.jpg', alt: 'Shreeyash 900 DV ventilation modes screen' },
-    { src: 'assets/img/adult-ventilator-3.jpg', alt: 'Shreeyash 900 DV adult ventilator rear view' }
+    { src: 'assets/img/900DV Adult Ventilator/900DV ACMV VC.jpg', alt: 'Shreeyash 900 DV adult ventilator front view' },
+    { src: 'assets/img/900DV Adult Ventilator/ACMV VC Start Screen photo.jpg', alt: 'Shreeyash 900 DV adult ventilator alternate view' },
+    { src: 'assets/img/900DV Adult Ventilator/Adult Venti (2).png', alt: 'Shreeyash 900 DV ventilation modes screen' },
+    { src: 'assets/img/900DV Adult Ventilator/Full machine.jpg', alt: 'Shreeyash 900 DV adult ventilator rear view' },
+    { src: 'assets/img/900DV Adult Ventilator/Medical Ventilator Monitor Interface (1).png', alt: 'Shreeyash 900 DV ventilation modes screen' },
+    { src: 'assets/img/900DV Adult Ventilator/Modes screen to be brightened.jpeg', alt: 'Shreeyash 900 DV adult ventilator rear view' }
+
   ];
   var image = gallery.querySelector('[data-gallery-image]');
   var current = gallery.querySelector('[data-gallery-current]');

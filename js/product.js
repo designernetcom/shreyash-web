@@ -5,9 +5,11 @@
   if (!gallery) return;
 
   var images = [
-    { src: 'assets/img/neonantal-care-unit.jpg', alt: 'Neonatal and paediatric ventilator SW 21, front view' },
-    { src: 'assets/img/neonantal-care-unit-1.jpg', alt: 'Neonatal and paediatric ventilator SW 21, rear view' },
-    { src: 'assets/img/neonantal-care-unit-2.jpg', alt: 'SW 21 ventilator touch display showing an illustrative HFOV interface' }
+    { src: 'assets/img/900DV Neo/Modes screen to be edited.jpeg', alt: 'Neonatal and paediatric ventilator SW 21, front view' },
+    { src: 'assets/img/900DV Neo/Neo with compressor..png', alt: 'Neonatal and paediatric ventilator SW 21, rear view' },
+    { src: 'assets/img/900DV Neo/Neonatal Ventilator APRV Display.png', alt: 'SW 21 ventilator touch display showing an illustrative HFOV interface' },
+    { src: 'assets/img/900DV Neo/Neonatal Ventilator on Medical Trolley.png', alt: 'Neonatal and paediatric ventilator SW 21, on medical trolley' },
+    { src: 'assets/img/900DV Neo/Neonatal Ventilator with HFOV Display.png', alt: 'SW 21 ventilator touch display showing an illustrative HFOV interface' }
   ];
   var image = gallery.querySelector('[data-gallery-image]');
   var current = gallery.querySelector('[data-gallery-current]');

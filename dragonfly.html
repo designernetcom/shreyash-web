@@ -338,23 +338,99 @@
                   <span>DRAGONFLY</span><span>High Frequency Oscillator</span>
                 </div>
                 <div class="product-gallery__index">
-                  <span>01</span><i>/</i><span>01</span>
+                  <span data-gallery-current>01</span><i>/</i><span>02</span>
                 </div>
-                <img
+                <button
+                  class="gallery-control gallery-control--prev"
+                  type="button"
+                  data-gallery-prev
+                  aria-label="Previous Dragonfly image"
+                >
+                  ←</button
+                ><img
                   class="product-hero__device-image"
-                  src="assets/img/dragon-fly.jpg"
+                  data-gallery-image
+                  src="assets/img/Dragonfly HFOV/High-Frequency Oscillatory Ventilator Product Shot.png"
                   alt="Dragonfly High Frequency Oscillator by Shreeyash Electro Medicals"
                   width="1400"
                   height="800"
                   fetchpriority="high"
                 /><button
+                  class="gallery-control gallery-control--next"
+                  type="button"
+                  data-gallery-next
+                  aria-label="Next Dragonfly image"
+                >
+                  →</button
+                ><button
                   class="gallery-expand"
                   type="button"
-                  data-dragonfly-expand
+                  data-gallery-expand
                   aria-label="Open Dragonfly image fullscreen"
                 >
                   ＋
                 </button>
+              </div>
+              <div
+                class="product-gallery__thumbs"
+                role="tablist"
+                aria-label="Dragonfly product images"
+              >
+                <button
+                  class="gallery-thumb is-active"
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                  data-gallery-thumb="0"
+                >
+                  <img
+                    src="assets/img/Dragonfly HFOV/High-Frequency Oscillatory Ventilator Product Shot.png"
+                    alt="Dragonfly product view thumbnail"
+                    width="1400"
+                    height="800"
+                  /></button
+                ><button
+                  class="gallery-thumb"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  data-gallery-thumb="1"
+                >
+                  <img
+                    src="assets/img/Dragonfly HFOV/Dragonfly brighten.jpeg"
+                    alt="Dragonfly High Frequency Oscillator alternate product view thumbnail"
+                    width="1400"
+                    height="800"
+                    loading="lazy"
+                  />
+                </button>
+                <button
+  class="gallery-thumb"
+  type="button"
+  role="tab"
+  aria-selected="false"
+  data-gallery-thumb="2"
+>
+  <img
+    src="assets/img/Dragonfly HFOV/Dragonfly Neonatal Ventilator Monitor.png"
+    alt="Dragonfly Neonatal Ventilator Monitor"
+    loading="lazy"
+  />
+</button>
+
+<button
+  class="gallery-thumb"
+  type="button"
+  role="tab"
+  aria-selected="false"
+  data-gallery-thumb="3"
+>
+  <img
+    src="assets/img/Dragonfly HFOV/Change name to Dragonfly.jpeg"
+    alt="Dragonfly alternate product view"
+    loading="lazy"
+  />
+</button>
               </div>
               <p class="gallery-note">
                 <span class="status-dot"></span>Product view / Dragonfly
@@ -404,6 +480,173 @@
           </div>
         </div>
       </section>
+
+
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+    const gallery = document.querySelector(".dragonfly-gallery");
+
+    if (!gallery) return;
+
+    const mainImage = gallery.querySelector("[data-gallery-image]");
+    const thumbnails = Array.from(
+        gallery.querySelectorAll("[data-gallery-thumb]")
+    );
+
+    const prevButton = gallery.querySelector("[data-gallery-prev]");
+    const nextButton = gallery.querySelector("[data-gallery-next]");
+    const expandButton = gallery.querySelector("[data-gallery-expand]");
+
+    const currentCounter = gallery.querySelector("[data-gallery-current]");
+    const totalCounter = gallery.querySelector(".product-gallery__index span:last-child");
+
+    if (!mainImage || !thumbnails.length) return;
+
+    let currentIndex = 0;
+
+    // Get all image URLs from thumbnails
+    const images = thumbnails.map(function (thumb) {
+        const img = thumb.querySelector("img");
+
+        return {
+            src: img.src,
+            alt: img.alt
+        };
+    });
+
+    // Update main gallery
+    function updateGallery(index) {
+        currentIndex = (index + images.length) % images.length;
+
+        mainImage.src = images[currentIndex].src;
+        mainImage.alt = images[currentIndex].alt;
+
+        if (currentCounter) {
+            currentCounter.textContent = String(currentIndex + 1).padStart(2, "0");
+        }
+
+        if (totalCounter) {
+            totalCounter.textContent = String(images.length).padStart(2, "0");
+        }
+
+        thumbnails.forEach(function (thumb, i) {
+            const active = i === currentIndex;
+
+            thumb.classList.toggle("is-active", active);
+            thumb.setAttribute("aria-selected", active ? "true" : "false");
+        });
+    }
+
+    // Previous image
+    if (prevButton) {
+        prevButton.addEventListener("click", function () {
+            updateGallery(currentIndex - 1);
+        });
+    }
+
+    // Next image
+    if (nextButton) {
+        nextButton.addEventListener("click", function () {
+            updateGallery(currentIndex + 1);
+        });
+    }
+
+    // Thumbnail click
+    thumbnails.forEach(function (thumb, index) {
+        thumb.addEventListener("click", function () {
+            updateGallery(index);
+        });
+    });
+
+    // Fullscreen preview
+    let preview = null;
+
+    function openPreview() {
+        if (preview) return;
+
+        preview = document.createElement("div");
+        preview.className = "gallery-lightbox";
+
+        preview.innerHTML = `
+            <button class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+            <button class="lightbox-prev" type="button" aria-label="Previous image">&#8592;</button>
+            <img class="lightbox-image" src="" alt="">
+            <button class="lightbox-next" type="button" aria-label="Next image">&#8594;</button>
+        `;
+
+        document.body.appendChild(preview);
+
+        const previewImage = preview.querySelector(".lightbox-image");
+
+        function updatePreview() {
+            previewImage.src = images[currentIndex].src;
+            previewImage.alt = images[currentIndex].alt;
+        }
+
+        function closePreview() {
+            if (!preview) return;
+
+            preview.remove();
+            preview = null;
+            document.removeEventListener("keydown", handleKeyboard);
+            document.body.style.overflow = "";
+        }
+
+        function handleKeyboard(event) {
+            if (event.key === "Escape") closePreview();
+
+            if (event.key === "ArrowRight") {
+                updateGallery(currentIndex + 1);
+                updatePreview();
+            }
+
+            if (event.key === "ArrowLeft") {
+                updateGallery(currentIndex - 1);
+                updatePreview();
+            }
+        }
+
+        preview.querySelector(".lightbox-close")
+            .addEventListener("click", closePreview);
+
+        preview.querySelector(".lightbox-prev")
+            .addEventListener("click", function () {
+                updateGallery(currentIndex - 1);
+                updatePreview();
+            });
+
+        preview.querySelector(".lightbox-next")
+            .addEventListener("click", function () {
+                updateGallery(currentIndex + 1);
+                updatePreview();
+            });
+
+        preview.addEventListener("click", function (event) {
+            if (event.target === preview) closePreview();
+        });
+
+        document.addEventListener("keydown", handleKeyboard);
+
+        document.body.style.overflow = "hidden";
+
+        updatePreview();
+    }
+
+    if (expandButton) {
+        expandButton.addEventListener("click", openPreview);
+    }
+
+    // Initial gallery setup
+    updateGallery(0);
+});
+
+</script>
+
+
+
 
       <section
         class="product-highlights"
@@ -539,8 +782,7 @@
             <div class="btn-row" data-reveal style="--d: 260ms">
               <a class="btn btn--primary" href="contact.html"
                 >Request a demo<svg class="btn__icon" aria-hidden="true">
-                  <use href="#i-arrow" /></svg
-              ></a>
+                  <use href="#i-arrow" /></svg></a>
               <a
                 class="btn btn--ghost"
                 href="mailto:dragonfly.sushrut@shreeyashelectromedicals.com"
@@ -577,23 +819,19 @@
             >
               <li>
                 <a href="#" aria-label="LinkedIn"
-                  ><svg aria-hidden="true"><use href="#i-linkedin" /></svg
-                ></a>
+                  ><svg aria-hidden="true"><use href="#i-linkedin" /></svg></a>
               </li>
               <li>
                 <a href="#" aria-label="YouTube"
-                  ><svg aria-hidden="true"><use href="#i-youtube" /></svg
-                ></a>
+                  ><svg aria-hidden="true"><use href="#i-youtube" /></svg></a>
               </li>
               <li>
                 <a href="#" aria-label="Instagram"
-                  ><svg aria-hidden="true"><use href="#i-instagram" /></svg
-                ></a>
+                  ><svg aria-hidden="true"><use href="#i-instagram" /></svg></a>
               </li>
               <li>
                 <a href="#" aria-label="Facebook"
-                  ><svg aria-hidden="true"><use href="#i-facebook" /></svg
-                ></a>
+                  ><svg aria-hidden="true"><use href="#i-facebook" /></svg></a>
               </li>
             </ul>
           </div>

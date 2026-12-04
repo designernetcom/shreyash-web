@@ -3,10 +3,10 @@
   var gallery = document.querySelector('[data-gallery]');
   if (!gallery) return;
   var images = [
-    { src: 'assets/img/float2.jpg', alt: 'Float Warmer complete system by Shreeyash Electro Medicals' },
-    { src: 'assets/img/float4.jpg', alt: 'Float Warmer storage drawer detail' },
-    { src: 'assets/img/float5.jpg', alt: 'Float Warmer baby bed detail' },
-    { src: 'assets/img/float6.jpg', alt: 'Float Warmer radiant bed detail' }
+    { src: 'assets/img/Float/Back side float.jpg', alt: 'Float Warmer complete system by Shreeyash Electro Medicals' },
+    { src: 'assets/img/Float/Edit background.JPG', alt: 'Float Warmer storage drawer detail' },
+    { src: 'assets/img/Float/FLOAT.jpg', alt: 'Float Warmer baby bed detail' },
+    { src: 'assets/img/Float/Slider drop down.JPG', alt: 'Float Warmer radiant bed detail' }
   ];
   var image = gallery.querySelector('[data-gallery-image]');
   var current = gallery.querySelector('[data-gallery-current]');

@@ -1061,7 +1061,7 @@
 .product-page .product-gallery__main .product-hero__device-image {
     width: 100%;
     height: min(680px, 50vw);
-    object-fit: cover;
+    object-fit: contain;
     object-position: center;
     transform: scale(1.02)
 }

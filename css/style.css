@@ -3281,7 +3281,7 @@ body[data-nav-open] .nav-panel__list a {
 
 
 .hbee-section {
-  --hbee-bg: #07110f;
+  /* --hbee-bg: #07110f; */
   --hbee-surface: #0d1d19;
   --hbee-text: #cfe0db;
   --hbee-strong: #ffffff;
@@ -3363,7 +3363,7 @@ body[data-nav-open] .nav-panel__list a {
   margin: 0;
   background: #fff;
   aspect-ratio: 1 / 1.1;
-  display: grid;
+  /* display: grid; */
   place-items: center;
   overflow: hidden;
 }
@@ -3388,7 +3388,7 @@ body[data-nav-open] .nav-panel__list a {
   width: 100%;
   aspect-ratio: 1 / 1.15;
   padding: 0;
-  border: 2px solid transparent;
+  border: 2px solid #00000036;
   background: #fff;
   cursor: pointer;
   overflow: hidden;
@@ -3428,7 +3428,7 @@ body[data-nav-open] .nav-panel__list a {
   font-size: clamp(2.4rem, 6vw, 3.6rem);
   font-weight: 300;
   line-height: 1.05;
-  color: var(--hbee-strong);
+  /* color: var(--hbee-strong); */
   margin: 0 0 0.5rem;
 }
 
@@ -3441,7 +3441,7 @@ body[data-nav-open] .nav-panel__list a {
 .hbee-intro {
   font-size: 1.05rem;
   font-weight: 500;
-  color: var(--hbee-strong);
+  color: #555555;
   margin: 0 0 1.25rem;
   max-width: 38ch;
 }
@@ -3449,10 +3449,11 @@ body[data-nav-open] .nav-panel__list a {
 .hbee-text {
   margin: 0 0 1rem;
   max-width: 62ch;
+  color: #555555;
 }
 
 .hbee-text strong {
-  color: var(--hbee-strong);
+  color: #555555;
   font-weight: 600;
 }
 
@@ -3471,7 +3472,7 @@ body[data-nav-open] .nav-panel__list a {
   font-size: 0.72rem;
   padding: 0.3rem 0.65rem;
   background: var(--hbee-accent-dark);
-  color: var(--hbee-accent);
+  color: #a0ffe7;
   border-radius: 2px;
 }
 
@@ -3507,7 +3508,7 @@ body[data-nav-open] .nav-panel__list a {
 
 .hbee-cta-line {
   border-color: var(--hbee-border);
-  color: var(--hbee-strong);
+  color: #555555 !important;
   background: transparent;
 }
 
@@ -3551,7 +3552,7 @@ body[data-nav-open] .nav-panel__list a {
 
 
 .hbee-stats {
-  --hbee-stats-bg: #0a1713;
+  --hbee-stats-bg: #002a22;
   --hbee-stats-text: #9fc0b8;
   --hbee-stats-strong: #ffffff;
   --hbee-stats-border: #1d3a33;
@@ -3678,7 +3679,7 @@ body[data-nav-open] .nav-panel__list a {
 
 
 .hbee-how {
-  --hbee-how-bg: #07110f;
+  /* --hbee-how-bg: #07110f; */
   --hbee-how-text: #bcd0ca;
   --hbee-how-strong: #ffffff;
   --hbee-how-muted: #7f9992;
@@ -3739,14 +3740,15 @@ body[data-nav-open] .nav-panel__list a {
   font-size: clamp(1.9rem, 4.2vw, 2.6rem);
   font-weight: 300;
   line-height: 1.12;
-  color: var(--hbee-how-strong);
+  color: #000;
   max-width: 20ch;
 }
 
 .hbee-how-text {
   margin: 0 0 1rem;
-  font-size: 0.95rem;
+  font-size: 17px;
   max-width: 54ch;
+  color: #555555;
 }
 
 .hbee-how-list {
@@ -3755,7 +3757,7 @@ body[data-nav-open] .nav-panel__list a {
   list-style: none;
   font-family: var(--hbee-how-mono);
   font-size: 0.8rem;
-  color: var(--hbee-how-text);
+  color: #555555;
 }
 
 .hbee-how-list li {
@@ -3768,7 +3770,7 @@ body[data-nav-open] .nav-panel__list a {
   content: "—";
   position: absolute;
   left: 0;
-  color: var(--hbee-how-muted);
+  color: #04a587;
 }
 
 /* Figure */
@@ -3792,9 +3794,9 @@ body[data-nav-open] .nav-panel__list a {
 
 .hbee-how-caption {
   margin-top: 0.75rem;
-  font-size: 0.78rem;
+  font-size: 0.85rem;
   line-height: 1.5;
-  color: var(--hbee-how-muted);
+  color: #555555;
   max-width: 62ch;
 }
 
@@ -3833,7 +3835,7 @@ body[data-nav-open] .nav-panel__list a {
   margin: 0 0 0.5rem;
   font-size: 1.05rem;
   font-weight: 500;
-  color: var(--hbee-how-strong);
+  /* color: var(--hbee-how-strong); */
 }
 
 .hbee-how-step-text {
@@ -3841,6 +3843,7 @@ body[data-nav-open] .nav-panel__list a {
   font-size: 0.85rem;
   line-height: 1.55;
   max-width: 34ch;
+  color: #555555;
 }
 
 /* Tablet and mobile: stack the stages */
@@ -3865,7 +3868,7 @@ body[data-nav-open] .nav-panel__list a {
 
 
 .hbee-perf {
-  --hbee-perf-bg: #07110f;
+  --hbee-perf-bg: #002a22;
   --hbee-perf-card: #0a1713;
   --hbee-perf-text: #bcd0ca;
   --hbee-perf-strong: #ffffff;
@@ -4192,7 +4195,7 @@ body[data-nav-open] .nav-panel__list a {
 
 
 .hbee-modes {
-  --hbee-modes-bg: #07110f;
+  /* --hbee-modes-bg: #07110f; */
   --hbee-modes-text: #bcd0ca;
   --hbee-modes-strong: #ffffff;
   --hbee-modes-muted: #7f9992;
@@ -4234,7 +4237,7 @@ body[data-nav-open] .nav-panel__list a {
   font-size: clamp(1.9rem, 4.2vw, 2.6rem);
   font-weight: 300;
   line-height: 1.12;
-  color: var(--hbee-modes-strong);
+  /* color: var(--hbee-modes-strong); */
 }
 
 /* Layout */
@@ -4259,9 +4262,10 @@ body[data-nav-open] .nav-panel__list a {
 
 .hbee-modes-text {
   margin: 0 0 1.1rem;
-  font-size: 1rem;
+  font-size: 17px;
   line-height: 1.7;
   max-width: 52ch;
+  color: #555555;
 }
 
 .hbee-modes-text sub,
@@ -4293,7 +4297,7 @@ body[data-nav-open] .nav-panel__list a {
   margin: 0 0 0.3rem;
   font-size: 1rem;
   font-weight: 500;
-  color: var(--hbee-modes-strong);
+  color: #282828;
 }
 
 .hbee-modes-spec dd {
@@ -4326,7 +4330,7 @@ body[data-nav-open] .nav-panel__list a {
   margin-top: 0.85rem;
   font-size: 0.85rem;
   line-height: 1.55;
-  color: var(--hbee-modes-muted);
+  color: #555555;
   max-width: 62ch;
 }
 
@@ -4350,7 +4354,7 @@ body[data-nav-open] .nav-panel__list a {
 
 
 .hbee-research {
-  --hbee-research-bg: #0a1713;
+  --hbee-research-bg: #002a22;
   --hbee-research-card: #0b1b17;
   --hbee-research-text: #bcd0ca;
   --hbee-research-strong: #ffffff;
@@ -4500,7 +4504,7 @@ body[data-nav-open] .nav-panel__list a {
 
 
 .hbee-clin {
-  --hbee-clin-bg: #07110f;
+  /* --hbee-clin-bg: #07110f; */
   --hbee-clin-card: #0a1713;
   --hbee-clin-text: #bcd0ca;
   --hbee-clin-strong: #ffffff;
@@ -4543,15 +4547,16 @@ body[data-nav-open] .nav-panel__list a {
   font-size: clamp(1.9rem, 4.2vw, 2.6rem);
   font-weight: 300;
   line-height: 1.12;
-  color: var(--hbee-clin-strong);
+  /* color: var(--hbee-clin-strong); */
   max-width: 24ch;
 }
 
 .hbee-clin-intro {
   margin: 0 0 2rem;
-  font-size: 1rem;
+  font-size: 17px;
   line-height: 1.7;
   max-width: 62ch;
+  color: #555555;
 }
 
 /* Cards */
@@ -4564,7 +4569,7 @@ body[data-nav-open] .nav-panel__list a {
 .hbee-clin-card {
   min-width: 0;
   padding: 1.5rem;
-  background: var(--hbee-clin-card);
+  background: #144838;
   border: 1px solid var(--hbee-clin-border);
 }
 
@@ -4594,7 +4599,7 @@ body[data-nav-open] .nav-panel__list a {
   font-size: 0.66rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--hbee-clin-muted);
+  color: #91ffe1;
 }
 
 .hbee-clin-row dd {
@@ -4642,7 +4647,7 @@ body[data-nav-open] .nav-panel__list a {
 
 
 .hbee-docs {
-  --hbee-docs-bg: #07110f;
+  --hbee-docs-bg: #002a22;
   --hbee-docs-text: #bcd0ca;
   --hbee-docs-strong: #ffffff;
   --hbee-docs-muted: #7f9992;
@@ -4870,7 +4875,7 @@ body[data-nav-open] .nav-panel__list a {
 
 
 .hbee-enq {
-  --hbee-enq-bg: #0d1e19;
+  /* --hbee-enq-bg: #0d1e19; */
   --hbee-enq-field: #0a1713;
   --hbee-enq-text: #bcd0ca;
   --hbee-enq-strong: #ffffff;
@@ -4930,15 +4935,16 @@ body[data-nav-open] .nav-panel__list a {
   font-size: clamp(2rem, 4.6vw, 3rem);
   font-weight: 300;
   line-height: 1.12;
-  color: var(--hbee-enq-strong);
+  /* color: var(--hbee-enq-strong); */
   max-width: 14ch;
 }
 
 .hbee-enq-text {
   margin: 0 0 1.1rem;
-  font-size: 1rem;
+  font-size: 17px;
   line-height: 1.7;
   max-width: 50ch;
+  color: #555555;
 }
 
 .hbee-enq-contact {
@@ -4951,7 +4957,8 @@ body[data-nav-open] .nav-panel__list a {
 }
 
 .hbee-enq-contact a {
-  color: inherit;
+  /* color: inherit; */
+  color: #04a587;
   text-decoration: none;
 }
 
@@ -4999,7 +5006,7 @@ body[data-nav-open] .nav-panel__list a {
   padding: 0.75rem 0.75rem;
   font: 400 0.95rem var(--hbee-enq-sans);
   color: var(--hbee-enq-strong);
-  background: var(--hbee-enq-field);
+  /* background: var(--hbee-enq-field); */
   border: 1px solid var(--hbee-enq-border);
   border-radius: 2px;
   transition: border-color 0.2s;
@@ -5066,7 +5073,7 @@ body[data-nav-open] .nav-panel__list a {
 
 
 .hbee-review {
-  --hbee-review-bg: #361614;
+  --hbee-review-bg: #002a22;
   --hbee-review-text: #c7b3ae;
   --hbee-review-strong: #ffffff;
   --hbee-review-title: #f4e6e1;
@@ -5099,7 +5106,7 @@ body[data-nav-open] .nav-panel__list a {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--hbee-review-label);
+  color: #00ffcf;
 }
 
 .hbee-review-title {
@@ -5113,12 +5120,12 @@ body[data-nav-open] .nav-panel__list a {
 
 .hbee-review-list {
   margin: 0;
-  padding-left: 1.1rem;
+  /* padding-left: 1.1rem; */
   max-width: 62ch;
-  font-size: 0.95rem;
+  font-size: 17px;
   line-height: 1.75;
 }
-.hbee-review-list li { margin-bottom: 0.7rem; padding-left: 0.4rem; }
+.hbee-review-list li { margin-bottom: 0.7rem; padding-left: 0rem; color: #dddddd; }
 .hbee-review-list li::marker { color: var(--hbee-review-text); font-size: 0.85em; }
 .hbee-review-list strong { color: var(--hbee-review-strong); font-weight: 600; }
 .hbee-review-list sub { font-size: 0.7em; line-height: 0; }
@@ -5159,3 +5166,83 @@ body[data-nav-open] .nav-panel__list a {
   .hbee-review-wrap { padding-block: 3rem 2.5rem; }
   .hbee-foot-wrap { flex-direction: column; }
 }
+
+
+
+
+
+
+
+/* Fullscreen Product Gallery Preview */
+
+.gallery-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(0, 0, 0, 0.94);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.gallery-lightbox .lightbox-image {
+    max-width: 85%;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.gallery-lightbox button {
+    position: absolute;
+    border: 0;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 26px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery-lightbox button:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.gallery-lightbox .lightbox-close {
+    top: 25px;
+    right: 25px;
+    font-size: 32px;
+}
+
+.gallery-lightbox .lightbox-prev {
+    left: 25px;
+}
+
+.gallery-lightbox .lightbox-next {
+    right: 25px;
+}
+
+@media (max-width: 576px) {
+    .gallery-lightbox {
+        padding: 20px;
+    }
+
+    .gallery-lightbox .lightbox-image {
+        max-width: 100%;
+        max-height: 75vh;
+    }
+
+    .gallery-lightbox .lightbox-prev {
+        left: 10px;
+    }
+
+    .gallery-lightbox .lightbox-next {
+        right: 10px;
+    }
+}
+
